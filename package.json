@@ -1,0 +1,12 @@
+{
+  "name": "templateviral-scraper",
+  "version": "1.0.0",
+  "description": "Clean catalog + timeline/slot scraper for templateviral.web.id",
+  "type": "module",
+  "main": "scrape-templateviral.js",
+  "scripts": {
+    "list": "node scrape-templateviral.js --list",
+    "all": "node scrape-templateviral.js --all"
+  },
+  "license": "MIT"
+}
